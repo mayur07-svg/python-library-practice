@@ -1,0 +1,5 @@
+jupyter_env/
+.ipynb_checkpoints/
+chrome_temp_profile/
+__pycache__/
+
